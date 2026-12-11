@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+  background:
+    radial-gradient(circle at 15% 20%, #ffc4dc, transparent 35%),
+    radial-gradient(circle at 85% 80%, #d9b4ff, transparent 35%),
+    linear-gradient(135deg, #ffe0eb, #e8d5ff);
+  font-family: Georgia, serif;
+  color: #653b55;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "♡  ♥  ♡  ♥  ♡";
+  position: fixed;
+  top: 8%;
+  left: 5%;
+  font-size: 30px;
+  color: rgba(255, 255, 255, 0.5);
+  animation: float 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.welcome {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  padding: 40px 30px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid white;
+  border-radius: 28px;
+  box-shadow: 0 20px 60px rgba(160, 75, 120, 0.2);
+  animation: appear 1s ease-out;
+}
+
+h1 {
+  font-size: 32px;
+  color: #d95791;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #c34c87;
+  margin: 25px 0 15px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+button {
+  background: linear-gradient(135deg, #ed6b9c, #a86bd6);
+  color: white;
+  border: none;
+  padding: 15px 26px;
+  border-radius: 35px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(180, 80, 140, 0.3);
+  transition: 0.3s ease;
+  margin-top: 12px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(180, 80, 140, 0.4);
+}
+
+#message {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #f3c6dc;
+  animation: appear 1s ease;
+}
+
+#response {
+  margin-top: 20px;
+  color: #c34c87;
+  font-weight: bold;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .welcome {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Message For You ❤️</title>
+</head>
+<body>
+
+    <main class="welcome">
+        <div class="heart">♥</div>
+
+        <h1>Hey, Selmantha ❤️</h1>
+
+        <p>
+            There's something I've been wanting to tell you.
+            Take a little moment to read this.
+        </p>
+
+        <button onclick="showMessage()">
+            Open my message ❤️
+        </button>
+
+<section id="message" style="display: none;">
+    <h2>I've missed our connection ❤️</h2>
+
+    <p>
+        These past days have given me time to reflect,
+        understand myself and think about us.
+    </p>
+
+    <p>
+        I feel like I'm ready to reconnect.
+        I hope you've also had the time and peace
+        you needed during this space.
+    </p>
+
+    <p>
+        I don't expect everything to become perfect
+        overnight. I just want us to communicate,
+        understand each other better and make
+        things healthier between us.
+    </p>
+
+    <p>
+        I still value what we have, and I'd love
+        for us to take things one step at a time.
+    </p>
+
+    <h2>Whenever you're ready, let's talk. ❤️</h2>
+
+    <p>With love,</p>
+    <h3>Your Teddy ❤️</h3>
+
+<form action="https://formspree.io/f/xxxxxxxx" method="POST">
+  <input type="hidden" name="message"
+         value="Selmantha clicked I'm ready to talk ❤️">
+
+  <button type="submit">I'm ready to talk ❤️</button>
+</form>
+
+<p id="response" style="display: none;">
+    That means a lot to me. Let's take things one step
+    at a time. No pressure, just understanding. ❤️
+</p>
+    </main>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Message For You ❤️</title>
+</head>
+<body>
+
+    <main class="welcome">
+        <div class="heart">♥</div>
+
+        <h1>Hey, Selmantha ❤️</h1>
+
+        <p>
+            There's something I've been wanting to tell you.
+            Take a little moment to read this.
+        </p>
+
+        <button onclick="showMessage()">
+            Open my message ❤️
+        </button>
+
+        <section id="message" style="display: none;">
+            <h2>A little something from me</h2>
+            <p>
+                The space has given me time to reflect,
+                and I'm ready for us to talk again.
+            </p>
+        </section>
+    </main>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
